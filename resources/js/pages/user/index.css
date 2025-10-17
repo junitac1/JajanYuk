@@ -1,0 +1,199 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* jajanYuk Food Delivery Design System - Warm, appetizing colors for food business */
+
+@layer base {
+  :root {
+    /* Main brand colors - warm and appetizing */
+    --background: 0 0% 100%;
+    --foreground: 15 25% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 15 25% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 15 25% 15%;
+
+    /* Primary - Deep warm red for CTA buttons and accents */
+    --primary: 355 85% 45%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Secondary - Warm orange for highlights */
+    --secondary: 25 95% 53%;
+    --secondary-foreground: 15 25% 15%;
+
+    /* Muted backgrounds */
+    --muted: 25 15% 96%;
+    --muted-foreground: 15 10% 45%;
+
+    /* Accent - Light warm tone */
+    --accent: 25 35% 92%;
+    --accent-foreground: 15 25% 15%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 25 10% 89%;
+    --input: 25 10% 89%;
+    --ring: 355 85% 45%;
+
+    --radius: 0.75rem;
+
+    /* Custom food-themed colors */
+    --food-red: 355 85% 45%;
+    --food-orange: 25 95% 53%;
+    --food-yellow: 45 90% 60%;
+    --food-green: 120 40% 45%;
+    --warm-bg: 25 15% 96%;
+    --warm-text: 15 25% 25%;
+    --deal-bg: 355 85% 45%;
+    
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(355 85% 45%), hsl(25 95% 53%));
+    --gradient-warm: linear-gradient(180deg, hsl(25 15% 98%), hsl(25 15% 92%));
+    --gradient-deal: linear-gradient(135deg, hsl(355 85% 45%), hsl(355 75% 35%));
+    
+    /* Shadows */
+    --shadow-warm: 0 4px 20px hsl(355 85% 45% / 0.15);
+    --shadow-card: 0 2px 10px hsl(15 10% 20% / 0.1);
+    --shadow-button: 0 4px 15px hsl(355 85% 45% / 0.3);
+    
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 15 25% 8%;
+    --foreground: 25 15% 92%;
+
+    --card: 15 20% 12%;
+    --card-foreground: 25 15% 92%;
+
+    --popover: 15 20% 12%;
+    --popover-foreground: 25 15% 92%;
+
+    --primary: 355 85% 55%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 25 75% 45%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 15 15% 20%;
+    --muted-foreground: 25 10% 65%;
+
+    --accent: 15 15% 20%;
+    --accent-foreground: 25 15% 92%;
+
+    --destructive: 0 75% 50%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 15 15% 25%;
+    --input: 15 15% 25%;
+    --ring: 355 85% 55%;
+    
+    --warm-bg: 15 15% 15%;
+    --warm-text: 25 15% 85%;
+    --deal-bg: 355 85% 45%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  /* Custom food-themed utility classes */
+  .gradient-primary {
+    background: var(--gradient-primary);
+  }
+
+  .gradient-warm {
+    background: var(--gradient-warm);
+  }
+
+  .gradient-deal {
+    background: var(--gradient-deal);
+  }
+
+  .shadow-warm {
+    box-shadow: var(--shadow-warm);
+  }
+
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+
+  .shadow-button {
+    box-shadow: var(--shadow-button);
+  }
+
+  .transition-smooth {
+    transition: var(--transition-smooth);
+  }
+
+  .transition-bounce {
+    transition: var(--transition-bounce);
+  }
+
+  .text-warm {
+    color: hsl(var(--warm-text));
+  }
+
+  .bg-warm {
+    background-color: hsl(var(--warm-bg));
+  }
+
+  /* Food category colors */
+  .food-red {
+    color: hsl(var(--food-red));
+  }
+
+  .food-orange {
+    color: hsl(var(--food-orange));
+  }
+
+  .food-yellow {
+    color: hsl(var(--food-yellow));
+  }
+
+  .food-green {
+    color: hsl(var(--food-green));
+  }
+}
